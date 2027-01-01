@@ -1,5 +1,24 @@
 [
   {
+    "slug": "aomori-candle-night-cafe-20270109",
+    "title": "キャンドルナイトカフェ",
+    "date": "2027-01-09",
+    "start": "17:30",
+    "end": "19:00",
+    "prefecture": "青森県",
+    "city": "青森市",
+    "venue": "縁結びBar 珠手箱（BLACKBOX 2階）",
+    "address": "青森県青森市古川1丁目14-3",
+    "eligibility": "25〜45歳の独身男女",
+    "fee": "男性6,500円、女性1,500円（プチスイーツとおかわり自由のソフトドリンク付き）",
+    "deadline": "",
+    "organizer": "珠手箱",
+    "source": "https://adsc.jp/2026/12/15/43166/",
+    "description": "青森市古川で、土曜の夕方にスイーツと飲み物を囲む恋活カフェです。受付は17時15分から。主催者のInstagramに「1/9 恋活カフェ 参加希望」とメッセージを送って申し込みます。男女各10人で、定員に達し次第締め切ります。",
+    "checked": "2027-01-02",
+    "online": false
+  },
+  {
     "slug": "fuji-love-story-20270116",
     "title": "Fuji Love Story ～富士山と火の見櫓が見守る恋～",
     "date": "2027-01-16",
@@ -54,6 +73,25 @@
     "source": "https://www.city.oyabe.toyama.jp/shiseijyouhou/1003195/1008086.html",
     "description": "新年の運勢を話題に、スイーツを囲んで交流する約10人の会です。マッチングもあります。受付は13時から。同行者がいる場合も市の案内にあるフォームから一人ずつ申し込みます。応募多数の場合は、おやべ縁結びの会の登録者を優先して抽選します。",
     "checked": "2027-01-01",
+    "online": false
+  },
+  {
+    "slug": "shikokuchuo-taniku-ochakai-20270122",
+    "title": "平日の夜に楽しむ♪多肉植物寄せ植えワークとお茶会",
+    "date": "2027-01-22",
+    "start": "19:30",
+    "end": "21:30",
+    "prefecture": "愛媛県",
+    "city": "四国中央市",
+    "venue": "ダイニングカフェのまん",
+    "address": "愛媛県四国中央市村松町436番地1",
+    "eligibility": "30〜39歳の独身男女",
+    "fee": "1,000円（お茶会付き）",
+    "deadline": "2027-01-15",
+    "organizer": "思い出キャンプ実行委員会",
+    "source": "https://www.city.shikokuchuo.ehime.jp/soshiki/20/61637.html",
+    "description": "金曜の夜に、多肉植物を鉢に寄せ植えしながら交流します。お茶を飲んでゆっくり話す時間もあります。募集は男女各5〜7人で、応募多数の場合は抽選です。四国中央市の案内にあるGoogleフォームから申し込めます。",
+    "checked": "2027-01-02",
     "online": false
   },
   {
@@ -304,6 +342,25 @@
     "online": false
   },
   {
+    "slug": "ichinoseki-pikaichi-kon-20270131",
+    "title": "ピカいちコン",
+    "date": "2027-01-31",
+    "start": "13:00",
+    "end": "16:00",
+    "prefecture": "岩手県",
+    "city": "一関市",
+    "venue": "SWS東日本シビックホール一関（一関文化センター）2階 多目的室",
+    "address": "岩手県一関市大手町2-16",
+    "eligibility": "満25〜45歳の独身男女。男性は一関市在住または市内勤務の方。女性は居住地不問",
+    "fee": "男性2,500円、女性500円（女性は友人と参加で半額）",
+    "deadline": "2027-01-22",
+    "organizer": "一関市",
+    "source": "https://www.city.ichinoseki.iwate.jp/archive/p20261214171734",
+    "description": "当日用の名前で参加できる交流会です。婚活トークのセミナーに続き、グループと1対1で会話します。マッチング結果は翌日に届きます。男女各10人で、応募多数の場合は抽選。一関市の案内にある二次元コードから1月22日16時までに申し込みます。",
+    "checked": "2027-01-02",
+    "online": false
+  },
+  {
     "slug": "uji-tea-walk-20270206",
     "title": "お茶と、恋と、宇治さんぽ。",
     "date": "2027-02-06",
@@ -339,6 +396,25 @@
     "source": "https://www.pref.shimane.lg.jp/education/syoushika/en/enmusubi/concierge_event.html",
     "description": "スイーツを囲んでグループで話し、価値観をテーマにしたビンゴを楽しんだ後、1対1で話せる時間があります。男女各15人を募集し、抽選結果は1月30日以降に発表予定です。当日は本人確認書類とスマートフォンが必要。案内される駐車場から会場までは徒歩約7分です。",
     "checked": "2026-12-29",
+    "online": false
+  },
+  {
+    "slug": "okaya-natural-konkatsu-20270206",
+    "title": "岡谷ナチュラル婚活 ～心がほどける、あたたかな出会い～",
+    "date": "2027-02-06",
+    "start": "14:30",
+    "end": "18:30",
+    "prefecture": "長野県",
+    "city": "岡谷市",
+    "venue": "COFFEE10 2階イベントスペース",
+    "address": "長野県岡谷市本町2-5-7-1",
+    "eligibility": "28〜45歳くらいの独身の方",
+    "fee": "男性5,000円、女性3,000円（コーヒー・ケーキ・お土産付き）",
+    "deadline": "2027-01-24",
+    "organizer": "岡谷市地域創生推進課",
+    "source": "https://www.city.okaya.lg.jp/soshikikarasagasu/tiikisousei/mahishisousei/okayanisumu/32142.html",
+    "description": "14時にカフェに集合し、14時30分から自己紹介と街歩きが始まります。店に戻って1対1で話した後は、自由に交流できます。男女各12人を抽選で決定。申込フォームの入力に加え、公式LINEの友だち登録と氏名の送信が必要です。1月24日23時締切で、定員に達すると早めに締め切る場合があります。",
+    "checked": "2027-01-02",
     "online": false
   },
   {
@@ -434,6 +510,25 @@
     "source": "https://adsc.jp/2026/12/15/43163/",
     "description": "八戸パークホテルで、軽食を取りながら自由に話す立食形式の交流会です。男女各20人程度を募集し、当日はニックネームでも参加できます。八戸法人会の専用フォームで申し込む際に顔写真付きの本人確認書類が必要です。男性はジャケットを着用してください。",
     "checked": "2027-01-01",
+    "online": false
+  },
+  {
+    "slug": "sakurai-casual-konkatsu-lunch-20270213",
+    "title": "アメリカンダイナーで楽しむ！カジュアル婚活ランチ ～バレンタインにチョコっといい出会い～",
+    "date": "2027-02-13",
+    "start": "11:30",
+    "end": "15:00",
+    "prefecture": "奈良県",
+    "city": "桜井市",
+    "venue": "BARRIO（バリオ）",
+    "address": "奈良県桜井市桜井203-2",
+    "eligibility": "25〜39歳の独身男女",
+    "fee": "男性4,000円、女性3,000円",
+    "deadline": "2027-02-02",
+    "organizer": "桜井市こども政策課",
+    "source": "https://www.city.sakurai.lg.jp/sosiki/kodomokateibu/kodomoseisakuka/kekkonnkannrenn/kekkonouen/haropato/10304.html",
+    "description": "桜井駅南口から徒歩2分のダイナーで、ランチとデザートを囲みます。クイズや自由に話せる時間があり、最後にマッチングを行います。受付は11時から。男女各10人で、応募多数の場合は抽選です。桜井市の案内から2月2日13時までにフォームで申し込めます。",
+    "checked": "2027-01-02",
     "online": false
   },
   {
